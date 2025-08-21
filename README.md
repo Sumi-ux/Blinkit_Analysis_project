@@ -10,8 +10,8 @@ _To conduct a comprehensive analysis of Blinkit's sales performance, customer sa
 - <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
 - <a href="#tools--technologies">Tools & Technologies</a>
-- <a href="#Key-KPIs">Data Cleaning & Preparation</a>
-- <a href="#Visualizations">Exploratory Data Analysis (EDA)</a>
+- <a href="#Key-KPIs">Key-KPI</a>
+- <a href="#Visualizations">Visualizations</a>
 - <a href="#author--contact">Author & Contact</a>
 
 ---
