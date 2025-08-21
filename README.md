@@ -10,7 +10,7 @@ _To conduct a comprehensive analysis of Blinkit's sales performance, customer sa
 - <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
 - <a href="#tools--technologies">Tools & Technologies</a>
-- <a href="#Key-KPIs">Key-KPI</a>
+- <a href="#Key-KPIs">Key-KPIs</a>
 - <a href="#Visualizations">Visualizations</a>
 - <a href="#author--contact">Author & Contact</a>
 
@@ -39,7 +39,7 @@ The analysis is designed to highlight key trends, customer behavior, and busines
 - GitHub
 
 ---
-<h2><a class="anchor" id="Key-KPIs"></a>Project Structure</h2>
+<h2><a class="anchor" id="Key-KPIs"></a>Key-KPIs</h2>
 
 - Total Sales – Overall revenue from all items.
 - Average Sales – Revenue per transaction.
@@ -47,7 +47,7 @@ The analysis is designed to highlight key trends, customer behavior, and busines
 - Average Rating – Customer satisfaction score.
 
 ---
-<h2><a class="anchor" id="Visualizations"></a>Data Cleaning & Preparation</h2>
+<h2><a class="anchor" id="Visualizations"></a>Visualizations</h2>
 
 - Total Sales by Fat Content (Donut Chart) – Impact of fat content on sales.
 - Total Sales by Item Type (Bar Chart) – Performance of different product categories.
